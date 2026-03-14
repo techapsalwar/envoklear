@@ -45,6 +45,27 @@ Route::post('/contact', [ContactController::class, 'store'])->name('contact.stor
 
 Route::post('/newsletter', [NewsletterController::class, 'store'])->name('newsletter.store');
 
+// Policy pages
+Route::get('/T&C', function () {
+    return Inertia::render('Policies/TermsConditions');
+})->name('terms');
+
+Route::get('/privacy_policy', function () {
+    return Inertia::render('Policies/PrivacyPolicy');
+})->name('privacy_policy');
+
+Route::get('/refund_policy', function () {
+    return Inertia::render('Policies/RefundPolicy');
+})->name('refund_policy');
+
+Route::get('/return_policy', function () {
+    return Inertia::render('Policies/ReturnPolicy');
+})->name('return_policy');
+
+Route::get('/shipping_policy', function () {
+    return Inertia::render('Policies/ShippingPolicy');
+})->name('shipping_policy');
+
 Route::middleware(['auth', 'verified'])->group(function () {
     Route::get('/dashboard', [App\Http\Controllers\Admin\DashboardController::class, 'index'])->name('dashboard');
 

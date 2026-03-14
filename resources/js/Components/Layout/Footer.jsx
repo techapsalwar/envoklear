@@ -195,13 +195,22 @@ export default function Footer() {
                     <p className="text-gray-500 text-sm">
                         &copy; {new Date().getFullYear()} <span className="text-white">EnvoKlear</span>. All rights reserved.
                     </p>
-                    <div className="flex items-center gap-6 text-sm">
-                        <a href="#" className="text-gray-500 hover:text-white transition-colors flex items-center gap-1">
+                    <div className="flex flex-wrap items-center gap-4 text-sm">
+                        <Link href="/privacy_policy" className="text-gray-500 hover:text-white transition-colors flex items-center gap-1">
                             Privacy Policy <ArrowUpRight className="w-3 h-3" />
-                        </a>
-                        <a href="#" className="text-gray-500 hover:text-white transition-colors flex items-center gap-1">
-                            Terms of Service <ArrowUpRight className="w-3 h-3" />
-                        </a>
+                        </Link>
+                        <Link href="/T&C" className="text-gray-500 hover:text-white transition-colors flex items-center gap-1">
+                            Terms &amp; Conditions <ArrowUpRight className="w-3 h-3" />
+                        </Link>
+                        <Link href="/refund_policy" className="text-gray-500 hover:text-white transition-colors flex items-center gap-1">
+                            Refund Policy <ArrowUpRight className="w-3 h-3" />
+                        </Link>
+                        <Link href="/return_policy" className="text-gray-500 hover:text-white transition-colors flex items-center gap-1">
+                            Return Policy <ArrowUpRight className="w-3 h-3" />
+                        </Link>
+                        <Link href="/shipping_policy" className="text-gray-500 hover:text-white transition-colors flex items-center gap-1">
+                            Shipping Policy <ArrowUpRight className="w-3 h-3" />
+                        </Link>
                     </div>
                 </motion.div>
             </div>
